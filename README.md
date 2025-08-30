@@ -16,11 +16,11 @@ For example, I have a Mastodon profile at [@tonysull@indieweb.social](https://in
 
 ```bash
 # npm
-npm i @astrojs/rss
+npm i astro-webfinger
 # yarn
-yarn add @astrojs/rss
+yarn add astro-webfinger
 # pnpm
-pnpm i @astrojs/rss
+pnpm i astro-webfinger
 ```
 
 ## Configuration
